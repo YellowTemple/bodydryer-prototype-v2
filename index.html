@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6.0">
+<link rel="stylesheet" href="styles.css?v=6.3">
 </head>
 <body>
 
@@ -68,11 +68,11 @@
   <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menu openen of sluiten">
   <label class="nav-burger" for="nav-toggle"><span class="burger-lines" aria-hidden="true"></span><span>Menu</span></label>
   <nav class="nav-links" aria-label="Hoofdmenu">
+    <a href="#film">Film</a>
     <a href="#collectie">Collectie</a>
     <a href="#techniek">Techniek</a>
     <a href="#thuis">Voor thuis</a>
     <a href="#zakelijk">Voor zakelijk</a>
-    <a href="#film">Film</a>
     <a href="#faq">Vragen</a>
     <a class="nav-cta btn-solid-on-dark" href="#contact">Offerte aanvragen</a>
   </nav>
@@ -125,6 +125,26 @@
       <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-layers"/></svg><span class="body-m">Voor thuis en zakelijk</span></li>
     </ul>
 
+  </section>
+
+  <!-- 1b. Film -->
+  <section class="film bg-light-1 boxed-l pad-tb-128 flex-column gutter-64 anchor" id="film">
+    <div class="flex-column gap-24 flex-align-center text-center reveal">
+      <div class="sec-label centered"><span class="sub-title subtitle-on-light">De BodyDryer in beeld</span></div>
+      <h2 class="title-2 heading-on-light measure-l">Ontdek hoe de BodyDryer werkt</h2>
+      <p class="body-l body-on-light measure-m">In een korte film zie je hoe de BodyDryer werkt en wat de kracht is van de negatieve ionentechnologie.</p>
+    </div>
+    <div class="film-player reveal">
+      <video id="film-video" preload="metadata" playsinline poster="images/film-still.jpg" aria-label="Film over de BodyDryer">
+        <source src="video/commercial-vol.mp4" type="video/mp4">
+      </video>
+      <button class="film-play" id="film-play" type="button" aria-label="Speel de film af"><span><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></button>
+    </div>
+    <ul class="film-points" aria-label="Voordelen">
+      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><span class="body-l body-on-light">Snel en comfortabel droog</span></li>
+      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="body-l body-on-light">Zuivere lucht dankzij negatieve ionen</span></li>
+      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-leaf"/></svg><span class="body-l body-on-light">Hygiënisch en duurzaam</span></li>
+    </ul>
   </section>
 
   <!-- 2. Productintroductie -->
@@ -367,26 +387,6 @@
     <figure class="frame frame-line ratio-5-6 zoom reveal">
       <img src="images/spa-pool.jpg" alt="Donkere BodyDryer met warme luchtstroom naast een zwembad in een luxe resort" loading="lazy" width="1200" height="1313">
     </figure>
-  </section>
-
-  <!-- 6c. Film -->
-  <section class="film bg-light-1 boxed-l pad-tb-128 flex-column gutter-64 anchor" id="film">
-    <div class="flex-column gap-24 flex-align-center text-center reveal">
-      <div class="sec-label centered"><span class="sub-title subtitle-on-light">De BodyDryer in beeld</span></div>
-      <h2 class="title-2 heading-on-light measure-l">Ontdek de technologie achter de BodyDryer</h2>
-      <p class="body-l body-on-light measure-m">In een korte film zie je hoe de BodyDryer werkt en wat de kracht is van de negatieve ionentechnologie.</p>
-    </div>
-    <div class="film-player reveal">
-      <video id="film-video" preload="metadata" playsinline poster="images/film-still.jpg" aria-label="Film over de BodyDryer">
-        <source src="video/commercial-vol.mp4" type="video/mp4">
-      </video>
-      <button class="film-play" id="film-play" type="button" aria-label="Speel de film af"><span><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></button>
-    </div>
-    <ul class="film-points" aria-label="Voordelen">
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><span class="body-l body-on-light">Snel en comfortabel droog</span></li>
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="body-l body-on-light">Zuivere lucht dankzij negatieve ionen</span></li>
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-leaf"/></svg><span class="body-l body-on-light">Hygiënisch en duurzaam</span></li>
-    </ul>
   </section>
 
   <!-- 7. Duurzaamheid -->
