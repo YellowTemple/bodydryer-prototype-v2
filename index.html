@@ -49,6 +49,8 @@
     <symbol id="i-towels" viewBox="0 0 24 24"><path d="M3 5h18M7 5v12.500a1.500 1.500 0 0 0 1.500 1.500h7a1.500 1.500 0 0 0 1.500-1.500V5M7 9.500h10M7 15h10"/></symbol>
     <symbol id="i-play-circle" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM10 8.500l6 3.500-6 3.500z"/></symbol>
     <symbol id="i-outlets" viewBox="0 0 24 24"><path d="M6.500 6.500a1.500 1.500 0 1 0 0-.01M12 6.500a1.500 1.500 0 1 0 0-.01M17.500 6.500a1.500 1.500 0 1 0 0-.01M6.500 12a1.500 1.500 0 1 0 0-.01M12 12a1.500 1.500 0 1 0 0-.01M17.500 12a1.500 1.500 0 1 0 0-.01M6.500 17.500a1.500 1.500 0 1 0 0-.01M12 17.500a1.500 1.500 0 1 0 0-.01M17.500 17.500a1.500 1.500 0 1 0 0-.01"/></symbol>
+    <symbol id="i-idcard" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM7 10h3M7 14h3M14 10h4M14 14h4"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></symbol>
   </defs>
 </svg>
@@ -60,6 +62,7 @@
     <span class="hide-s">Uitstekend</span>
     <span><span class="ph">[score]</span>/5</span>
     <span class="stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span>
+    <span class="strip-count-m">(<span class="ph">[aantal]</span> reviews)</span>
   </p>
   <p class="strip-count hide-s body-on-light">Gebaseerd op <span class="ph">[aantal]</span> reviews</p>
   <a class="strip-link hide-s text-link link-on-light flex-row flex-align-center gap-8" href="#reviews">Bekijk alle reviews <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -108,10 +111,12 @@
       <div class="audience-col flex-column gap-8">
         <h2 class="title-4 heading-on-light">Voor thuis</h2>
         <p class="body-m body-on-light">Geniet iedere dag van het comfort van afdrogen met warme lucht</p>
+        <a class="aud-arrow" href="#thuis" aria-label="Naar thuis"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="audience-col flex-column gap-8">
         <h2 class="title-4 heading-on-light">Voor bedrijven</h2>
         <p class="body-m body-on-light">Verhoog het comfort en de kwaliteit van uw gastbeleving met een innovatieve droogoplossing</p>
+        <a class="aud-arrow" href="#zakelijk" aria-label="Naar zakelijk"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
 
@@ -143,7 +148,7 @@
       </video>
       <div class="film-content boxed-l body-on-dark">
         <div class="film-copy flex-column gap-24">
-          <div class="sec-label on-dark"><span class="sub-title subtitle-on-dark">Innovatieve technologie</span></div>
+          <div class="sec-label on-dark no-line"><span class="sub-title subtitle-on-dark">Innovatieve technologie</span></div>
           <h2 class="title-3 heading-on-dark">De technologie achter het comfort</h2>
           <p class="body-l measure-m">Achter het stijlvolle design van de Body Dryer gaat slimme technologie schuil. Ontwikkeld met oog voor comfort, gebruiksgemak en een gelijkmatige luchtverdeling.</p>
         </div>
@@ -208,6 +213,7 @@
         </div>
       </article>
     </div>
+    <div class="col-m" id="col-m" aria-roledescription="carrousel" aria-label="Modellen"></div>
 
   </section>
 
@@ -226,7 +232,7 @@
 
     <div class="tech-copy flex-column gap-32">
       <div class="flex-column gap-24 reveal">
-        <div class="sec-label"><span class="sub-title subtitle-on-light">Bodydryer Premium</span></div>
+        <div class="sec-label no-line"><span class="sub-title subtitle-on-light">Bodydryer Premium</span></div>
         <h2 class="title-2 heading-on-light">Verfijnd design, passend bij jouw interieur</h2>
         <p class="body-l body-on-light measure-m">De Body Dryer Premium combineert functionaliteit met een stijlvolle uitstraling. De strakke vormgeving en keuze uit drie kleuren zorgen ervoor dat de lichaamsdroger mooi aansluit bij verschillende interieurstijlen.</p>
       </div>
@@ -584,9 +590,12 @@
     </nav>
     <div class="flex-column gap-8 body-s">
       <p>BodyDryer</p>
-      <p class="detail-on-dark">Louis Braillelaan 80<br>2719 EK Zoetermeer</p>
-      <p class="detail-on-dark">KvK 74269208<br>BTW NL859831917B01</p>
-      <a class="text-link link-on-dark fit" href="https://bodydryer.eu">bodydryer.eu</a>
+      <p class="detail-on-dark f-rows">
+        <span class="f-row"><svg class="icon f-ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Louis Braillelaan 80<br>2719 EK Zoetermeer</span></span>
+        <span class="f-row"><svg class="icon f-ico" aria-hidden="true"><use href="#i-idcard"/></svg><span>KvK 74269208</span></span>
+        <span class="f-row"><svg class="icon f-ico" aria-hidden="true"><use href="#i-layers"/></svg><span>BTW NL859831917B01</span></span>
+      </p>
+      <a class="text-link link-on-dark fit f-link" href="https://bodydryer.eu"><svg class="icon f-ico" aria-hidden="true"><use href="#i-link"/></svg><span>bodydryer.eu</span></a>
     </div>
   </div>
   <p class="hairline-t on-dark pad-tb-24 body-s detail-on-dark">© 2026 BodyDryer. Alle rechten voorbehouden.</p>
@@ -632,6 +641,106 @@
       });
       if (ok) form.classList.add('is-sent');
     });
+  })();
+</script>
+<script>
+  /* Collectie op mobiel: carrousel met bijbehorende modeltekst (bouwt op de bestaande modelkaarten) */
+  (function () {
+    var section = document.getElementById('collectie');
+    var host = document.getElementById('col-m');
+    if (!section || !host) return;
+    var models = section.querySelectorAll('.collection-grid .model');
+    if (!models.length) return;
+    var mq = window.matchMedia('(max-width: 900px)');
+    var track = document.createElement('div'); track.className = 'col-track'; track.tabIndex = 0;
+    var dots = document.createElement('div'); dots.className = 'col-dots';
+    var info = document.createElement('div'); info.className = 'col-info'; info.setAttribute('aria-live', 'polite');
+    var slides = [], panels = [], dotEls = [], current = 0;
+    var arrow = '<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>';
+    models.forEach(function (m, i) {
+      var name = m.querySelector('h3').textContent;
+      var s = document.createElement('div'); s.className = 'col-slide';
+      var img = m.querySelector('img').cloneNode(true); img.loading = 'lazy'; s.appendChild(img);
+      track.appendChild(s); slides.push(s);
+      var d = document.createElement('button'); d.type = 'button'; d.className = 'col-dot'; d.setAttribute('aria-label', 'Toon ' + name);
+      d.addEventListener('click', function () { go(i); }); dots.appendChild(d); dotEls.push(d);
+      var p = document.createElement('div'); p.className = 'col-panel'; p.hidden = true;
+      var meta = m.querySelector('.model-meta').cloneNode(true);
+      var desc = m.querySelector('.model-meta + p').cloneNode(true);
+      var spec = m.querySelector('.spec-list').cloneNode(true);
+      spec.querySelectorAll('use').forEach(function (u) { u.setAttribute('href', '#i-check'); });
+      var buy = m.querySelector('.model-buy');
+      var price = document.createElement('p'); price.className = 'col-price';
+      price.innerHTML = buy.querySelector('.model-price').outerHTML + buy.querySelector('.model-price + span').outerHTML;
+      var cta = buy.querySelector('a');
+      var btn = document.createElement('a'); btn.className = 'btn-green col-btn'; btn.href = cta.getAttribute('href');
+      btn.innerHTML = cta.textContent.trim() + ' ' + arrow;
+      [meta, desc, spec, price, btn].forEach(function (n) { p.appendChild(n); });
+      info.appendChild(p); panels.push(p);
+    });
+    var wrap = document.createElement('div'); wrap.className = 'col-stage';
+    function nav(dir) { var b = document.createElement('button'); b.type = 'button'; b.className = 'col-nav col-' + (dir < 0 ? 'prev' : 'next'); b.setAttribute('aria-label', dir < 0 ? 'Vorig model' : 'Volgend model'); b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>'; b.addEventListener('click', function () { go(Math.max(0, Math.min(slides.length - 1, current + dir))); }); return b; }
+    wrap.appendChild(track); wrap.appendChild(nav(-1)); wrap.appendChild(nav(1));
+    host.appendChild(wrap); host.appendChild(dots); host.appendChild(info);
+    function setActive(i) {
+      current = i;
+      slides.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      panels.forEach(function (p, k) { p.hidden = k !== i; });
+      dotEls.forEach(function (d, k) { d.classList.toggle('is-active', k === i); if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      wrap.classList.toggle('at-start', i === 0); wrap.classList.toggle('at-end', i === slides.length - 1);
+    }
+    function target(i) { var s = slides[i]; return s.offsetLeft - (track.clientWidth - s.offsetWidth) / 2; }
+    function go(i) { track.scrollTo({ left: target(i), behavior: 'smooth' }); setActive(i); }
+    var t;
+    track.addEventListener('scroll', function () {
+      clearTimeout(t);
+      t = setTimeout(function () {
+        var c = track.scrollLeft + track.clientWidth / 2, best = 0, bd = 1e9;
+        slides.forEach(function (s, k) { var d = Math.abs(s.offsetLeft + s.offsetWidth / 2 - c); if (d < bd) { bd = d; best = k; } });
+        if (best !== current) setActive(best);
+      }, 60);
+    }, { passive: true });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(Math.min(slides.length - 1, current + 1)); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(Math.max(0, current - 1)); }
+    });
+    function apply() { section.classList.toggle('js-col', mq.matches); if (mq.matches) { track.scrollLeft = target(current); } }
+    models.forEach(function (m, i) { if (m.querySelector('h3').textContent.trim() === 'Premium') current = i; });
+    setActive(current); apply();
+    (mq.addEventListener ? mq.addEventListener('change', apply) : mq.addListener(apply));
+    window.addEventListener('resize', function () { if (mq.matches) track.scrollLeft = target(current); });
+  })();
+</script>
+<script>
+  /* Vertrouwd op mobiel: logo's als carrousel met pijlen en stippen */
+  (function () {
+    var row = document.querySelector('#vertrouwd .logo-row');
+    if (!row) return;
+    var stage = document.createElement('div'); stage.className = 'logo-stage';
+    row.parentNode.insertBefore(stage, row); stage.appendChild(row);
+    var prev = document.createElement('button'), next = document.createElement('button'), dots = document.createElement('div');
+    prev.type = next.type = 'button'; prev.className = 'logo-nav logo-prev'; next.className = 'logo-nav logo-next';
+    prev.setAttribute('aria-label', 'Vorige klanten'); next.setAttribute('aria-label', 'Volgende klanten');
+    prev.innerHTML = next.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>';
+    dots.className = 'logo-dots';
+    stage.appendChild(prev); stage.appendChild(next); stage.parentNode.insertBefore(dots, stage.nextSibling);
+    function pages() { return Math.max(1, Math.round(row.scrollWidth / row.clientWidth)); }
+    function page() { return Math.round(row.scrollLeft / row.clientWidth); }
+    function go(p) { row.scrollTo({ left: p * row.clientWidth, behavior: 'smooth' }); }
+    function build() {
+      dots.innerHTML = '';
+      for (var i = 0; i < pages(); i++) { (function (i) { var b = document.createElement('button'); b.type = 'button'; b.className = 'logo-dot'; b.setAttribute('aria-label', 'Toon klanten ' + (i + 1)); b.addEventListener('click', function () { go(i); }); dots.appendChild(b); })(i); }
+      mark();
+    }
+    function mark() {
+      var p = page(), n = pages();
+      [].forEach.call(dots.children, function (d, i) { d.classList.toggle('is-active', i === p); });
+      stage.classList.toggle('at-start', p === 0); stage.classList.toggle('at-end', p >= n - 1);
+    }
+    prev.addEventListener('click', function () { go(Math.max(0, page() - 1)); });
+    next.addEventListener('click', function () { go(Math.min(pages() - 1, page() + 1)); });
+    var t; row.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(mark, 60); }, { passive: true });
+    window.addEventListener('resize', build); build();
   })();
 </script>
 </body>
