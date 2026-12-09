@@ -44,6 +44,11 @@
     <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 20c-3-1-5-4-5-8 2 0 4 1 5 3 1-2 3-3 5-3 0 4-2 7-5 8zM12 15c-1.500-2-1.500-5 0-8 1.500 3 1.500 6 0 8zM3 11c1.500.5 2.500 2 3 4M21 11c-1.500.5-2.500 2-3 4"/></symbol>
     <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.500 7.500v9M3.500 10v4M17.500 7.500v9M20.500 10v4M6.500 12h11"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0zM12 9v7.500M17.500 6h2.500M17.500 9.500H20M17.500 13H20"/></symbol>
+    <symbol id="i-touch" viewBox="0 0 24 24"><path d="M9 11V5.500a1.500 1.500 0 0 1 3 0V10M12 9.500a1.500 1.500 0 0 1 3 0V11M15 10.500a1.500 1.500 0 0 1 3 0v4.500a6 6 0 0 1-6 6h-1a5 5 0 0 1-4-2l-3.200-4.700a1.500 1.500 0 0 1 2.400-1.800L9 15V11"/></symbol>
+    <symbol id="i-towels" viewBox="0 0 24 24"><path d="M3 5h18M7 5v12.500a1.500 1.500 0 0 0 1.500 1.500h7a1.500 1.500 0 0 0 1.500-1.500V5M7 9.500h10M7 15h10"/></symbol>
+    <symbol id="i-play-circle" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM10 8.500l6 3.500-6 3.500z"/></symbol>
+    <symbol id="i-outlets" viewBox="0 0 24 24"><path d="M6.500 6.500a1.500 1.500 0 1 0 0-.01M12 6.500a1.500 1.500 0 1 0 0-.01M17.500 6.500a1.500 1.500 0 1 0 0-.01M6.500 12a1.500 1.500 0 1 0 0-.01M12 12a1.500 1.500 0 1 0 0-.01M17.500 12a1.500 1.500 0 1 0 0-.01M6.500 17.500a1.500 1.500 0 1 0 0-.01M12 17.500a1.500 1.500 0 1 0 0-.01M17.500 17.500a1.500 1.500 0 1 0 0-.01"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></symbol>
   </defs>
 </svg>
@@ -88,10 +93,13 @@
       <div class="hero-lines" aria-hidden="true"><span></span><span></span></div>
       <div class="hero-content boxed-l">
         <div class="hero-text flex-column gap-24 body-on-dark">
-          <span class="sub-title subtitle-on-dark">BodyDryer Premium</span>
-          <h1 class="title-2 heading-on-dark">Het laatste detail van je badkamer</h1>
-          <p class="body-l measure-m">Een lichaamsdroger met warme lucht, ontworpen voor interieurs waar elk detail ertoe doet.</p>
-          <div><a class="btn-solid" href="#collectie">Ontdek de collectie</a></div>
+          <span class="sub-title subtitle-on-dark">De Body Dryer</span>
+          <h1 class="title-2 heading-on-dark">Een nieuwe manier van afdrogen.</h1>
+          <p class="body-l measure-m">Ervaar het comfort van warme lucht die je lichaam droogt. Zonder handdoek, met alle ruimte om te ontspannen.</p>
+          <div class="hero-actions">
+            <a class="btn-solid" href="#">Ontdek de bodydryer</a><!-- link volgt -->
+            <a class="btn-outline-on-dark" href="#">Bekijk hoe het werkt</a><!-- link volgt -->
+          </div>
         </div>
       </div>
       <span class="scroll-cue" aria-hidden="true"></span>
@@ -99,13 +107,11 @@
     <div class="audience bg-light-1 boxed-l">
       <div class="audience-col flex-column gap-8">
         <h2 class="title-4 heading-on-light">Voor thuis</h2>
-        <p class="body-m body-on-light">Ervaar iedere dag de luxe van warme lucht.</p>
-        <a class="arrow-link link-arrow flex-row flex-align-center gap-8 heading-on-light" href="#collectie">Ontdek de collectie <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="body-m body-on-light">Geniet iedere dag van het comfort van afdrogen met warme lucht</p>
       </div>
       <div class="audience-col flex-column gap-8">
-        <h2 class="title-4 heading-on-light">Voor professionals</h2>
-        <p class="body-m body-on-light">Verhoog het comfort en de gastbeleving.</p>
-        <a class="arrow-link link-arrow flex-row flex-align-center gap-8 heading-on-light" href="#zakelijk">Ontdek de mogelijkheden <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h2 class="title-4 heading-on-light">Voor bedrijven</h2>
+        <p class="body-m body-on-light">Verhoog het comfort en de kwaliteit van uw gastbeleving met een innovatieve droogoplossing</p>
       </div>
     </div>
 
@@ -114,106 +120,46 @@
       <div class="moment-text flex-column gap-32 reveal">
         <span class="bronze-line" aria-hidden="true"></span>
         <h2 class="title-2 heading-on-light">Afdrogen als rustmoment</h2>
-        <p class="body-l body-on-light measure-m">Stap uit de douche en laat de warme lucht het overnemen. De BodyDryer droogt je comfortabel, hygiënisch en volledig handsfree.</p>
+        <p class="body-l body-on-light measure-m">De Body Dryer omhult je lichaam met een zachte, warme luchtstroom. Je hoeft niet te wrijven of te bukken, maar kunt ontspannen terwijl je lichaam droogt. Zo wordt afdrogen een natuurlijk verlengstuk van de wellnessbeleving.</p>
       </div>
     </div>
 
     <ul class="signs bg-olive boxed-l body-on-dark" aria-label="Kenmerken">
-      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-wind"/></svg><span class="body-m">Warme, zachte lucht</span></li>
-      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-leaf"/></svg><span class="body-m">Hygiënisch en contactloos</span></li>
-      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-diamond"/></svg><span class="body-m">Luxe en duurzaam</span></li>
-      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-layers"/></svg><span class="body-m">Voor thuis en zakelijk</span></li>
+      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-thermo"/></svg><span class="body-m">Instelbare warmte en luchtkracht</span></li>
+      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-shield"/></svg><span class="body-m">Antibacterieel oppervlak</span></li>
+      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-touch"/></svg><span class="body-m">Eenvoudig in gebruik</span></li>
+      <li class="sign flex-column flex-align-center gap-16 text-center"><svg class="icon heading-on-dark" aria-hidden="true"><use href="#i-towels"/></svg><span class="body-m">Minder handdoeken nodig</span></li>
     </ul>
 
   </section>
 
-  <!-- 1b. Film -->
-  <section class="film bg-light-1 boxed-l pad-tb-128 flex-column gutter-64 anchor" id="film">
-    <div class="flex-column gap-24 flex-align-center text-center reveal">
-      <div class="sec-label centered"><span class="sub-title subtitle-on-light">De BodyDryer in beeld</span></div>
-      <h2 class="title-2 heading-on-light measure-l">Ontdek hoe de BodyDryer werkt</h2>
-      <p class="body-l body-on-light measure-m">In een korte film zie je hoe de BodyDryer werkt en wat de kracht is van de negatieve ionentechnologie.</p>
-    </div>
-    <div class="film-player reveal">
-      <video id="film-video" preload="metadata" playsinline poster="images/film-still.jpg" aria-label="Film over de BodyDryer">
-        <source src="video/commercial-vol.mp4" type="video/mp4">
+  <!-- 1b. Technologie en film -->
+  <section class="film anchor" id="film">
+    <div class="film-stage" id="film-stage">
+      <img class="film-bg" src="images/film-technologie.jpg" alt="Close-up van de BodyDryer met display en warme luchtstroom in een lichte badkamer" width="1672" height="941" loading="lazy">
+      <div class="film-scrim" aria-hidden="true"></div>
+      <video id="film-video" preload="metadata" playsinline poster="images/film-technologie.jpg" aria-label="Film over de technologie van de Body Dryer">
+        <source src="video/269-web.mp4" type="video/mp4">
       </video>
-      <button class="film-play" id="film-play" type="button" aria-label="Speel de film af"><span><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></button>
-    </div>
-    <ul class="film-points" aria-label="Voordelen">
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><span class="body-l body-on-light">Snel en comfortabel droog</span></li>
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="body-l body-on-light">Zuivere lucht dankzij negatieve ionen</span></li>
-      <li class="film-point flex-column flex-align-center gap-16 text-center"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-leaf"/></svg><span class="body-l body-on-light">Hygiënisch en duurzaam</span></li>
-    </ul>
-  </section>
-
-  <!-- 2. Productintroductie -->
-  <div class="sun-light sun-top bg-light-1">
-    <div class="duo boxed-l">
-      <a class="duo-panel" href="#collectie">
-        <img src="images/thuis-bad.jpg" alt="Vrijstaand bad met een handdoek en een olijfboom in een warme badkamer van natuursteen" loading="lazy" width="1672" height="941">
-        <div class="duo-body flex-column gap-16">
-          <h2 class="title-3 heading-on-dark">Voor thuis</h2>
-          <p class="body-m measure-s">Luxe en comfort in je eigen badkamer.</p>
-          <span class="btn-outline-on-dark btn-s fit">Bekijk de collectie <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      <div class="film-content boxed-l body-on-dark">
+        <div class="film-copy flex-column gap-24">
+          <div class="sec-label on-dark"><span class="sub-title subtitle-on-dark">Innovatieve technologie</span></div>
+          <h2 class="title-3 heading-on-dark">De technologie achter het comfort</h2>
+          <p class="body-l measure-m">Achter het stijlvolle design van de Body Dryer gaat slimme technologie schuil. Ontwikkeld met oog voor comfort, gebruiksgemak en een gelijkmatige luchtverdeling.</p>
         </div>
-      </a>
-      <a class="duo-panel" href="#zakelijk">
-        <img src="images/professionals-spa.jpg" alt="Luxe wellnessruimte met een sauna, een ligbed met opgerolde handdoeken en een verlicht zwembad" loading="lazy" width="1672" height="941">
-        <div class="duo-body flex-column gap-16">
-          <h2 class="title-3 heading-on-dark">Voor professionals</h2>
-          <p class="body-m measure-s">Voor hotels, wellnesscentra en andere zakelijke toepassingen.</p>
-          <span class="btn-outline-on-dark btn-s fit">Ontdek de mogelijkheden <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </div>
-      </a>
-    </div>
-
-  <section class="boxed-l pad-tb-128 flex-column gutter-96 anchor" id="ontwerp">
-    <div class="intro-grid gutter-48">
-      <div class="intro-text flex-column gap-32">
-        <div class="sec-label no-line reveal"><span class="sub-title subtitle-on-light">Het ontwerp</span></div>
-        <h2 class="title-3 heading-on-light reveal">Een lichaamsdroger die thuishoort in een ontworpen interieur</h2>
-        <p class="body-l body-on-light measure-m reveal">Je stapt uit de douche en laat warme lucht het werk doen. Geen koude handdoek, geen wrijven, geen haast. Een rustig, strak ontwerp dat past bij natuursteen, hout en warm licht.</p>
-      </div>
-      <div class="intro-collage">
-        <figure class="collage-fig reveal">
-          <div class="frame frame-fill zoom"><img src="images/premium-2.jpg" alt="Witte BodyDryer in een douche met natuursteen en een sauna met warme houttinten" loading="lazy" width="1200" height="1600"></div>
-          <figcaption class="body-s detail-on-light">Natuursteen, hout en warm licht</figcaption>
-        </figure>
-        <figure class="collage-fig collage-side reveal">
-          <div class="frame frame-fill zoom"><img src="images/bediening.jpg" alt="Een hand bedient het digitale display van de BodyDryer, met warme luchtstroom" loading="lazy" width="1600" height="900"></div>
-          <figcaption class="body-s detail-on-light">Digitaal display voor eenvoudige bediening</figcaption>
-        </figure>
+        <ul class="film-points" aria-label="Technologie">
+          <li class="film-point"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><h3 class="body-m heading-on-dark">Negatieve ionentechnologie</h3><p class="body-s detail-on-dark">Geïntegreerde ionentechnologie.</p></li>
+          <li class="film-point"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-thermo"/></svg><h3 class="body-m heading-on-dark">Intelligente warmteregeling</h3><p class="body-s detail-on-dark">Een systeem dat de luchttemperatuur regelt.</p></li>
+          <li class="film-point"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-touch"/></svg><h3 class="body-m heading-on-dark">LCD-touchscreen</h3><p class="body-s detail-on-dark">Eenvoudige en overzichtelijke bediening.</p></li>
+          <li class="film-point"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-outlets"/></svg><h3 class="body-m heading-on-dark">Luchtuitlaten</h3><p class="body-s detail-on-dark">Die voor een gelijkmatige verdeling van de lucht zorgen.</p></li>
+        </ul>
+        <div><button class="film-btn" id="film-play" type="button"><svg class="icon icon-s" aria-hidden="true"><use href="#i-play-circle"/></svg>Bekijk de productfilm</button></div>
       </div>
     </div>
-
-    <ul class="usp-row" aria-label="Kort samengevat">
-      <li class="usp gap-12 reveal">
-        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg>
-        <h3 class="title-6 heading-on-light">Comfortabel drogen zonder handdoek</h3>
-        <p class="body-s detail-on-light">Warme lucht droogt je na het douchen, op je eigen tempo.</p>
-      </li>
-      <li class="usp gap-12 reveal">
-        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-shield"/></svg>
-        <h3 class="title-6 heading-on-light">Veilig en hygiënisch</h3>
-        <p class="body-s detail-on-light">Contactloos afdrogen, zonder vochtige of gedeelde handdoeken.</p>
-      </li>
-      <li class="usp gap-12 reveal">
-        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg>
-        <h3 class="title-6 heading-on-light">Bescherming van huid en haar</h3>
-        <p class="body-s detail-on-light">Afdrogen zonder te wrijven, dus zachter voor huid en haar.</p>
-      </li>
-      <li class="usp gap-12 reveal">
-        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-leaf"/></svg>
-        <h3 class="title-6 heading-on-light">Duurzaam en milieuvriendelijk</h3>
-        <p class="body-s detail-on-light">Minder handdoeken gebruiken en minder wassen.</p>
-      </li>
-    </ul>
   </section>
-  </div>
 
   <!-- 3. Productcollectie -->
-  <section class="bg-light-2 boxed-l pad-tb-160 flex-column gutter-96 anchor" id="collectie">
+  <section class="bg-light-2 boxed-l pad-t-160 pad-b-96 flex-column gutter-96 anchor" id="collectie">
     <div class="flex-row flex-justify-between flex-align-end flex-wrap gap-32">
       <div class="flex-column gap-24 reveal">
         <div class="sec-label no-line"><span class="sub-title subtitle-on-light">De collectie</span></div>
@@ -263,22 +209,45 @@
       </article>
     </div>
 
-    <ul class="service-strip bg-olive body-on-dark reveal" aria-label="Bestellen en bezorgen">
+  </section>
+
+  <ul class="service-strip bg-olive boxed-l body-on-dark" aria-label="Bestellen en bezorgen">
       <li class="service"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-truck"/></svg><div class="flex-column gap-4"><h3 class="title-6 heading-on-dark">Verzending</h3><p class="body-s detail-on-dark">€ 50, thuisbezorgd door PostNL</p></div></li>
       <li class="service"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-card"/></svg><div class="flex-column gap-4"><h3 class="title-6 heading-on-dark">Betalen</h3><p class="body-s detail-on-dark">Via iDEAL, Wero of PayPal</p></div></li>
       <li class="service"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-shield"/></svg><div class="flex-column gap-4"><h3 class="title-6 heading-on-dark">Garantie</h3><p class="body-s detail-on-dark">2 jaar garantie</p></div></li>
       <li class="service"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-tools"/></svg><div class="flex-column gap-4"><h3 class="title-6 heading-on-dark">Installatie</h3><p class="body-s detail-on-dark">Door een installateur, mogelijk vanaf € 544,50</p></div></li>
     </ul>
-  </section>
 
-  <!-- 4. Techniek -->
-  <section class="sun-green bg-olive boxed-l pad-tb-160 tech-grid gutter-96 body-on-dark anchor" id="techniek">
+  <!-- 2. Productintroductie -->
+  <section class="sun-light bg-light-1 tech-grid anchor" id="techniek">
     <input class="colour-radio" type="radio" name="colour" id="c-zwart" checked>
     <input class="colour-radio" type="radio" name="colour" id="c-grijs">
     <input class="colour-radio" type="radio" name="colour" id="c-wit">
 
+    <div class="tech-copy flex-column gap-32">
+      <div class="flex-column gap-24 reveal">
+        <div class="sec-label"><span class="sub-title subtitle-on-light">Bodydryer Premium</span></div>
+        <h2 class="title-2 heading-on-light">Verfijnd design, passend bij jouw interieur</h2>
+        <p class="body-l body-on-light measure-m">De Body Dryer Premium combineert functionaliteit met een stijlvolle uitstraling. De strakke vormgeving en keuze uit drie kleuren zorgen ervoor dat de lichaamsdroger mooi aansluit bij verschillende interieurstijlen.</p>
+      </div>
+      <div class="flex-column gap-24 reveal">
+        <fieldset class="swatch-set flex-row flex-wrap gap-12">
+          <legend class="visually-hidden">Kies een kleur</legend>
+          <label class="swatch sw-black" for="c-zwart"><i></i>Zwart</label>
+          <label class="swatch sw-grey" for="c-grijs"><i></i>Grijs</label>
+          <label class="swatch sw-white" for="c-wit"><i></i>Wit</label>
+        </fieldset>
+        <div class="colour-copy-wrap">
+          <p class="colour-copy cc-zwart body-m body-on-light measure-m">Zwart: een diepe, kalme uitstraling, sterk naast donkere tegels en natuursteen.</p>
+          <p class="colour-copy cc-grijs body-m body-on-light measure-m">Grijs: een zacht grijs dat meebeweegt met aardetinten, hout en beton.</p>
+          <p class="colour-copy cc-wit body-m body-on-light measure-m">Wit: helder en rustig, passend bij lichte badkamers.</p>
+        </div>
+      </div>
+      <div class="reveal"><a class="btn-green" href="#collectie">Bekijk de Premium</a></div>
+    </div>
+
     <div class="tech-media">
-      <div class="product-stage reveal">
+      <div class="product-stage">
         <img src="images/3kleuren.jpg" alt="De BodyDryer in zwart, grijs en wit naast elkaar in een badkamer met tegels" loading="lazy" width="1000" height="1333">
         <span class="ring u-black" aria-hidden="true"></span>
         <span class="ring u-grey" aria-hidden="true"></span>
@@ -289,36 +258,84 @@
       </div>
     </div>
 
-    <div class="flex-column gutter-64">
-      <div class="flex-column gap-24 reveal">
-        <div class="sec-label on-dark no-line"><span class="sub-title subtitle-on-dark">Techniek en kleur</span></div>
-        <h2 class="title-2 heading-on-dark">Techniek die je niet hoeft te zien</h2>
-        <p class="body-l measure-m">Warme lucht, ionentechnologie en een eenvoudige bediening. Het ontwerp blijft rustig, het comfort doet de rest.</p>
-      </div>
-
-      <div class="flex-column gap-24 reveal">
-        <fieldset class="swatch-set flex-row flex-wrap gap-12">
-          <legend class="visually-hidden">Kies een kleur</legend>
-          <label class="swatch sw-black" for="c-zwart"><i></i>Zwart</label>
-          <label class="swatch sw-grey" for="c-grijs"><i></i>Grijs</label>
-          <label class="swatch sw-white" for="c-wit"><i></i>Wit</label>
-        </fieldset>
-        <div class="colour-copy-wrap">
-          <p class="colour-copy cc-zwart body-m measure-m">Zwart: een diepe, kalme uitstraling, sterk naast donkere tegels en natuursteen.</p>
-          <p class="colour-copy cc-grijs body-m measure-m">Grijs: een zacht grijs dat meebeweegt met aardetinten, hout en beton.</p>
-          <p class="colour-copy cc-wit body-m measure-m">Wit: helder en rustig, passend bij lichte badkamers.</p>
-        </div>
-      </div>
-
-      <ul class="flex-column">
-        <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><div class="flex-column gap-8"><h3 class="title-5 heading-on-dark">Warme luchtstroom</h3><p class="body-m measure-m">Droog in enkele minuten, zonder handdoek en zonder te wrijven.</p></div></li>
-        <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg><div class="flex-column gap-8"><h3 class="title-5 heading-on-dark">Ionentechnologie</h3><p class="body-m measure-m">Een zachte luchtstroom met slimme ionentechnologie, standaard in alle modellen.</p></div></li>
-        <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sliders"/></svg><div class="flex-column gap-8"><h3 class="title-5 heading-on-dark">Instelbaar en stil</h3><p class="body-m measure-m">Instelbare warmte en luchtkracht en maximaal 75 dB, zodat het een rustmoment blijft (Basic).</p></div></li>
-        <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-drop"/></svg><div class="flex-column gap-8"><h3 class="title-5 heading-on-dark">Gebouwd voor natte ruimtes</h3><p class="body-m measure-m">Spatwaterdicht (IPX4) bij de Basic. De Premium is 100% waterdicht en bacteriebestendig.</p></div></li>
-        <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-display"/></svg><div class="flex-column gap-8"><h3 class="title-5 heading-on-dark">Eenvoudige bediening</h3><p class="body-m measure-m">Een digitaal display met warmte en luchtkracht binnen handbereik.</p></div></li>
-      </ul>
-    </div>
+  <ul class="tech-features">
+    <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg><div class="flex-column gap-8"><h3 class="title-6 heading-on-light">Warme luchtstroom</h3><p class="body-s measure-m">Droog in enkele minuten, zonder handdoek en zonder te wrijven.</p></div></li>
+    <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg><div class="flex-column gap-8"><h3 class="title-6 heading-on-light">Ionentechnologie</h3><p class="body-s measure-m">Een zachte luchtstroom met slimme ionentechnologie, standaard in alle modellen.</p></div></li>
+    <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-sliders"/></svg><div class="flex-column gap-8"><h3 class="title-6 heading-on-light">Instelbaar en stil</h3><p class="body-s measure-m">Instelbare warmte en luchtkracht en maximaal 75 dB, zodat het een rustmoment blijft (Basic).</p></div></li>
+    <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-drop"/></svg><div class="flex-column gap-8"><h3 class="title-6 heading-on-light">Gebouwd voor natte ruimtes</h3><p class="body-s measure-m">Spatwaterdicht (IPX4) bij de Basic. De Premium is 100% waterdicht en bacteriebestendig.</p></div></li>
+    <li class="feature reveal"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-display"/></svg><div class="flex-column gap-8"><h3 class="title-6 heading-on-light">Eenvoudige bediening</h3><p class="body-s measure-m">Een digitaal display met warmte en luchtkracht binnen handbereik.</p></div></li>
+  </ul>
   </section>
+
+  <div class="sun-light sun-top bg-light-1">
+    <div class="duo boxed-l">
+      <a class="duo-panel" href="#collectie">
+        <img src="images/thuis-bad.jpg" alt="Vrijstaand bad met een handdoek en een olijfboom in een warme badkamer van natuursteen" loading="lazy" width="1672" height="941">
+        <div class="duo-body flex-column gap-16">
+          <h2 class="title-3 heading-on-dark">Voor thuis</h2>
+          <p class="body-m measure-s">Luxe en comfort in je eigen badkamer.</p>
+          <span class="btn-outline-on-dark btn-s fit">Bekijk de collectie <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+      <a class="duo-panel" href="#zakelijk">
+        <img src="images/professionals-spa.jpg" alt="Luxe wellnessruimte met een sauna, een ligbed met opgerolde handdoeken en een verlicht zwembad" loading="lazy" width="1672" height="941">
+        <div class="duo-body flex-column gap-16">
+          <h2 class="title-3 heading-on-dark">Voor professionals</h2>
+          <p class="body-m measure-s">Voor hotels, wellnesscentra en andere zakelijke toepassingen.</p>
+          <span class="btn-outline-on-dark btn-s fit">Ontdek de mogelijkheden <svg class="icon icon-s" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <section class="sun-green bg-olive boxed-l pad-tb-128 flex-column gutter-96 body-on-dark anchor" id="ontwerp">
+    <div class="intro-grid gutter-48">
+      <div class="intro-text flex-column gap-32">
+        <div class="sec-label no-line reveal"><span class="sub-title subtitle-on-dark">Het ontwerp</span></div>
+        <h2 class="title-3 heading-on-dark reveal">Een lichaamsdroger die thuishoort in een ontworpen interieur</h2>
+        <p class="body-l body-on-dark measure-m reveal">Je stapt uit de douche en laat warme lucht het werk doen. Geen koude handdoek, geen wrijven, geen haast. Een rustig, strak ontwerp dat past bij natuursteen, hout en warm licht.</p>
+      </div>
+      <div class="intro-collage">
+        <figure class="collage-fig reveal">
+          <div class="frame frame-fill zoom"><img src="images/premium-2.jpg" alt="Witte BodyDryer in een douche met natuursteen en een sauna met warme houttinten" loading="lazy" width="1200" height="1600"></div>
+          <figcaption class="body-s detail-on-dark">Natuursteen, hout en warm licht</figcaption>
+        </figure>
+        <figure class="collage-fig collage-side reveal">
+          <div class="frame frame-fill zoom"><img src="images/bediening.jpg" alt="Een hand bedient het digitale display van de BodyDryer, met warme luchtstroom" loading="lazy" width="1600" height="900"></div>
+          <figcaption class="body-s detail-on-dark">Digitaal display voor eenvoudige bediening</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <ul class="usp-row" aria-label="Kort samengevat">
+      <li class="usp gap-12 reveal">
+        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-wind"/></svg>
+        <h3 class="title-6 heading-on-dark">Comfortabel drogen zonder handdoek</h3>
+        <p class="body-s detail-on-dark">Warme lucht droogt je na het douchen, op je eigen tempo.</p>
+      </li>
+      <li class="usp gap-12 reveal">
+        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-shield"/></svg>
+        <h3 class="title-6 heading-on-dark">Veilig en hygiënisch</h3>
+        <p class="body-s detail-on-dark">Contactloos afdrogen, zonder vochtige of gedeelde handdoeken.</p>
+      </li>
+      <li class="usp gap-12 reveal">
+        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <h3 class="title-6 heading-on-dark">Bescherming van huid en haar</h3>
+        <p class="body-s detail-on-dark">Afdrogen zonder te wrijven, dus zachter voor huid en haar.</p>
+      </li>
+      <li class="usp gap-12 reveal">
+        <svg class="icon icon-xl" aria-hidden="true"><use href="#i-leaf"/></svg>
+        <h3 class="title-6 heading-on-dark">Duurzaam en milieuvriendelijk</h3>
+        <p class="body-s detail-on-dark">Minder handdoeken gebruiken en minder wassen.</p>
+      </li>
+    </ul>
+  </section>
+
+
+
+
+  <!-- 4. Techniek -->
+
 
   <!-- 5. Beleving: achtergrondvideo -->
   <section class="rust boxed-l pad-tb-96 body-on-dark anchor" id="beleving">
@@ -589,7 +606,7 @@
     if (video) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
 
     var film = document.getElementById('film-video');
-    var filmSection = document.getElementById('film');
+    var stage = document.getElementById('film-stage');
     var playBtn = document.getElementById('film-play');
     if (film && playBtn) {
       playBtn.addEventListener('click', function () {
@@ -597,7 +614,8 @@
         film.muted = false;
         var fp = film.play(); if (fp && fp.catch) fp.catch(function () {});
       });
-      film.addEventListener('play', function () { filmSection.classList.add('is-started'); film.setAttribute('controls', ''); });
+      film.addEventListener('play', function () { stage.classList.add('is-playing'); film.setAttribute('controls', ''); });
+      film.addEventListener('ended', function () { stage.classList.remove('is-playing'); film.removeAttribute('controls'); film.load(); });
     }
 
     var form = document.getElementById('contact-form');
